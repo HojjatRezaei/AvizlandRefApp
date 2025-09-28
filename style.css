@@ -1,0 +1,43 @@
+html{
+    font-size: 15;
+    direction: rtl;
+    body{
+        background-color: gray;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .topcontainer{
+        display: flex;
+        flex-direction: row;
+        gap: 5px;
+        
+    }
+    .section{
+        background-color: white;
+        padding: 20px;
+        border-radius: 5px;
+    }
+    .bold{
+        font-weight: bold;
+        font-size: 25PX;
+        margin-bottom: 10px;
+    }
+    input{
+        padding: 5px;
+    }
+    select{
+        padding: 5px;
+    }
+    .gridstyle{
+        display: grid;
+        grid-template-columns: 250px 1fr;
+        gap: 5px;
+        margin: 5px 0px;
+        align-items: center;
+    }
+    label{
+        font-size: 15px;
+        font-weight: bold;
+    }
+}

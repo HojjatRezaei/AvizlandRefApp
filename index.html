@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="topcontainer">
+        <div class="section pdf">
+            <div class="bold">فایل های خود را انتخاب کنید</div>
+            <input type="file" id="pdf-file" accept="application/pdf" multiple/>
+        </div>
+        <div class="section img">
+            <div class="bold">تصویر رفرنس را انتخاب کنید</div>
+            <input type="file" id="img-file" accept="application/img" multiple/>
+        </div>
+    </div>
+
+    <div class="midsection section">
+        <div class="bold">مشخصات مشترک فایل های انتخابی</div>
+        <div class="gridstyle">
+            <label for="text-input">شماره درخواست (رفرنس)</label>
+            <input type="text" id="text-input" placeholder="شماره رفرنس" />
+            <label for="request-type">نوع درخواست (بسته بندی یا مونتاژ)</label>
+            <select id="request-type">
+                <option value="1">مونتاژ</option>
+                <option value="2">بسته بندی</option>
+            </select>
+            <label for="text-input">توضیحات کلی درخواست</label>
+            <input type="text" id="description-input" placeholder="توضیحات کلی رفرنس" />
+        </div>
+    </div>
+    <div class="detailSection section">
+        <div class="bold">بابت هر فایل انتخابی ، ردیف جدیدی برای وارد کردن اطلاعات ایجاد خواهد شد</div>
+        <table id="detailContainer">
+            <thead>
+                <tr>
+                    <th>نام فایل</th>
+                    <th>کد محصول</th>
+                    <th>کد فرمول</th>
+                    <th>کد کی ان دی</th>
+                    <th>اطلاعات اضافه محصول</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <button id="upload-btn">ثبت و بایگانی</button>
+</body>
+<script defer src="./index.js"></script>
+</html>
